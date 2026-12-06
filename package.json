@@ -1,4 +1,7 @@
 {
+  "ontrack": {
+    "visibility": "public"
+  },
   "devDependencies": {
     "surdesrails": "file:../../surdesrails"
   },
