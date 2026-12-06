@@ -9,7 +9,7 @@ propres images.
 Un screening `uske` place chaque image sous `ghcr.io/sncfdevelopers/oci/<nom>` seulement après un
 verdict `regis`, et consigne chaque décision dans le journal de sa policy. Le playbook qui la juge
 dépend de son régime, et une règle écrite range chaque image dans l'un des trois
-([ADR 0015](docs/adr/0015-trois-regimes-admission.md)) :
+([ADR 0015](docs/adr/local/0015-trois-regimes-admission.md)) :
 
 | Régime | Images | Ce qu'il exige |
 | --- | --- | --- |
